@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-141245-5864-TotientPlusInputPositiveDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5be261bcbbe56e7b1d850e507efcc723b3c1428b95d7e8d255937729037bc657",
+      "source": {
+        "revision": "2c141f4f626f8fc46763af6b7d731810a5876467",
+        "path": "README.md",
+        "sha256": "a74866c32a1c25d9df5cb68bf571e72b75f3b5bcf86f07781eed75aa6d33857a",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section III, printed p. 201 (PDF p. 5), paragraph beginning “I can not prove that the equation…”, sentence on positive density, first expression (the sum of an integer and its Euler totient).",
+        "prior_credit": "Paul Erdős posed this question in the cited 1974 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $\\varphi(n)$ be Euler’s totient, defined by\n\n$$\n\\varphi(n)=\\#\\{ k\\in\\mathbb{Z}_{>0} : 1\\le k\\le n,\\ \\gcd(k,n)=1\\}.\n$$\n\nDefine the set $A$ of values by\n\n$$\nA=\\{ n+\\varphi(n) : n\\in\\mathbb{Z}_{>0}\\}.\n$$\n\nDoes $A$ have positive natural density? Equivalently, determine whether there is a real number $d>0$ such that\n\n$$\n\\lim_{X\\to\\infty}\\frac{|A\\cap\\{1,\\ldots,X\\}|}{X}=d.\n$$",
+          "title": "Do sums of positive integers and their Euler totients have positive natural density?",
+          "value": "The formal statement gives density arguments a common counting function for comparing the distinct outputs of the totient map shifted by its input. A positive answer would establish that these outputs occupy a stable positive proportion of the positive integers."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，欧拉函数 $\\varphi(n)$ 定义为\n\n$$\n\\varphi(n)=\\#\\{ k\\in\\mathbb{Z}_{>0} : 1\\le k\\le n,\\ \\gcd(k,n)=1\\}.\n$$\n\n定义值集 $A$\n\n$$\nA=\\{ n+\\varphi(n) : n\\in\\mathbb{Z}_{>0}\\}.\n$$\n\n集合 $A$ 是否具有正的自然密度？等价地，判断是否存在实数 $d>0$，使得\n\n$$\n\\lim_{X\\to\\infty}\\frac{|A\\cap\\{1,\\ldots,X\\}|}{X}=d.\n$$",
+          "title": "正整数与其欧拉函数值之和的值集是否有正自然密度？",
+          "value": "形式化题面给出统一的计数函数，便于比较关于欧拉函数与输入之和的值集密度的论证。若命题成立，就说明这些不同的值在正整数中所占的比例收敛到一个正数。"
+        }
+      }
+    }
+  }
 }
